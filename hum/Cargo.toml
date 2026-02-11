@@ -1,0 +1,11 @@
+[package]
+name = "hum"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+hum-event = { workspace = true }
+hum-proto = { workspace = true }
+hum-modem = { workspace = true }
+anyhow = "1"

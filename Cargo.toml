@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = [
+    "hum-event",
+    "hum-proto",
+    "hum-modem",
+    "hum",
+]
+
+[workspace.dependencies]
+hum-event = { path = "hum-event" }
+hum-proto = { path = "hum-proto" }
+hum-modem = { path = "hum-modem" }
