@@ -1,0 +1,4 @@
+[env]
+# macOS: help the linker find SDK libraries (libiconv, etc.)
+# Update this path if your Xcode/SDK location changes.
+LIBRARY_PATH = { value = "/Applications/Xcode-26.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib", force = false }
